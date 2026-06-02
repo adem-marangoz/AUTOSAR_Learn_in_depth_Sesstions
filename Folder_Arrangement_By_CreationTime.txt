@@ -1,0 +1,41 @@
+Folder Arrangement by Creation Time
+Directory: C:\Users\saykal\Music\Learn-in-depth\Unit2
+Generated: 2026-06-01
+
+======================================================================
+
+ 1. 2026-06-01 09:36:19  Configration Parameters
+ 2. 2026-06-01 09:37:08  Understanding ARXML
+ 3. 2026-06-01 09:37:43  Adaptive Autosar
+ 4. 2026-06-01 09:38:29  Autosar ASW Layer concepts
+ 5. 2026-06-01 09:39:36  SWCs Types
+ 6. 2026-06-01 09:41:07  Ports and Interfaces
+ 7. 2026-06-01 09:42:06  Clinet Server Interface
+ 8. 2026-06-01 09:43:45  Composition and Connectors
+ 9. 2026-06-01 09:44:26  Runnables
+10. 2026-06-01 09:45:05  RTE Events
+11. 2026-06-01 09:45:38  RTE Layer
+12. 2026-06-01 09:46:35  Autosar Types and Data Conversion
+13. 2026-06-01 09:47:09  Door Lock Indication Project Part1
+14. 2026-06-01 09:48:41  Door Lock Indication Project Part2
+15. 2026-06-01 09:51:25  Door Lock Indication Project Part3
+16. 2026-06-01 09:52:18  Tools Environment setup
+17. 2026-06-01 09:57:49  OSEK_VDX
+18. 2026-06-01 09:59:04  Autosar OS Module OSEK-VDX Tasks
+19. 2026-06-01 10:00:55  Autosar OS Module OSEK-VDX Resources
+20. 2026-06-01 10:07:42  Autosar OS Module OSEK-VDX Countes_Alarm
+21. 2026-06-01 10:20:50  Autosar OS Module OSEK-VDX Events
+22. 2026-06-01 10:21:51  OSEK-VDX ISR
+23. 2026-06-01 10:22:34  Hooks Routines
+24. 2026-06-01 10:23:17  Autosar OS
+25. 2026-06-01 10:24:01  Autosar Project 1
+26. 2026-06-01 10:25:52  Autosar Project 2 ARXML Configuration
+27. 2026-06-01 10:28:10  Autosar Communication stack
+28. 2026-06-01 10:33:38  COM_feature-COM Transfer Mode and Property
+29. 2026-06-01 10:34:31  Autosar Com-Filter
+30. 2026-06-01 10:35:25  COM_feature- Bit Update
+31. 2026-06-01 10:36:12  COM_feature-Signal Group
+32. 2026-06-01 10:37:14  COM_feature- DeadLine Monitoring
+33. 2026-06-01 10:38:53  Memory Stack
+34. 2026-06-01 10:39:48  Memory Stack Practical
+35. 2026-06-01 10:40:57  Unit8 Materials & Offline Videos

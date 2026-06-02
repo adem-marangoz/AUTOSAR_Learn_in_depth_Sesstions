@@ -1,0 +1,17 @@
+# Large binaries / downloadable tools — keep these out of git
+# (download them separately; they bloat the repo and exceed GitHub's 100 MB limit)
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+
+# Java runtimes / SDKs
+jre.rar
+jre/
+jdk/
+
+# OS / editor cruft
+Thumbs.db
+.DS_Store
